@@ -1,0 +1,5 @@
+operation,input,expected_result
+PUT,"key=1,value=100","record added"
+GET,"key=1","100"
+DEL,"key=1","record deleted"
+COUNT,"empty table","0"
